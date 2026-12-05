@@ -2,6 +2,8 @@
 
 [简体中文](README_ZH.md) | English
 
+**Maintenance status: The portable edition is discontinued.** v1.0.5 is the final open-source release. The ZIP and MIT-licensed source remain available to download, use and build. Future fixes and features will ship in the Microsoft Store edition. Existing core features remain free.
+
 <p align="center">
   <img src="screenshots/preview-en.jpg" alt="DesktopSnap" width="800">
 </p>
@@ -42,7 +44,7 @@ Download directly from the Microsoft Store for automatic updates and a more secu
 </a>
 
 ### 2. Portable Version (GitHub Releases)
-1. Download the latest release package from the [Releases](../../releases/latest) page.
+1. Download the final v1.0.5 portable ZIP from [GitHub Releases](https://github.com/liu-houliang/DesktopSnap/releases).
 2. Extract the ZIP file to your preferred location.
 3. Run `DesktopSnap.exe` to start the application.
 

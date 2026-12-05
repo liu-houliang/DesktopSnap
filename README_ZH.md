@@ -2,6 +2,8 @@
 
 简体中文 | [English](README.md)
 
+**维护状态：免安装版已停止维护。** v1.0.5 是最终开源版本。源码和 ZIP 下载继续保留，可按 MIT 许可证使用和自行构建。后续修复和新功能将在微软商店版发布，现有基础功能继续免费。
+
 <p align="center">
   <img src="screenshots/preview.jpg" alt="界面截图" width="800">
 </p>
@@ -42,7 +44,7 @@
 </a>
 
 ### 2. 便携版 (GitHub Releases)
-1. 从 [Releases](../../releases/latest) 页面下载最新版本的安装包。
+1. 从 [GitHub Releases](https://github.com/liu-houliang/DesktopSnap/releases) 下载最终免安装版 v1.0.5 的 ZIP。
 2. 将 ZIP 文件解压到您喜欢的位置。
 3. 运行 `DesktopSnap.exe` 即可启动程序。
 
